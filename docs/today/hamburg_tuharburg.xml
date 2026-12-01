@@ -3,96 +3,6 @@
 <?xml-stylesheet href="https://cdn.jsdelivr.net/npm/om-style@1.0.0/lightgreen.css" type="text/css"?>
 <openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
   <canteen>
-    <day date="2026-11-30">
-      <category name="Pottkieker">
-        <meal>
-          <name>Mexikanischer Bohnentopf mit Gemüse , Fladenbrot (Se,GlW)</name>
-          <note>Sellerie und Sellerieerzeugnisse</note>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
-          <note>mit Konservierungsstoff</note>
-          <price role="employee">3.50</price>
-          <price role="other">4.80</price>
-          <price role="student">2.20</price>
-        </meal>
-      </category>
-      <category name="CampusKlassiker">
-        <meal>
-          <name>Rindergeschnetzeltes mit Pilzen in Rahm , Spätzle (Ei,GlW), Butterbrösel (GlW)</name>
-          <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
-          <note>Rind</note>
-          <price role="employee">7.20</price>
-          <price role="other">8.50</price>
-          <price role="student">5.90</price>
-        </meal>
-      </category>
-      <category name="CampusVital">
-        <meal>
-          <name>Frisch aus dem Wok, gebratene Gemüsepfanne , Reis</name>
-          <note>Lieblingsessen</note>
-          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
-          <price role="employee">4.90</price>
-          <price role="other">6.20</price>
-          <price role="student">3.60</price>
-        </meal>
-      </category>
-      <category name="CampusWorld">
-        <meal>
-          <name>Gebratene Pierogi mit Kartoffel-Quarkfüllung (1,Ei,Mi,Sl,GlW), Dill-Quark , Rote Beete Salat</name>
-          <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
-          <note>Vegetarisch</note>
-          <note>mit Süßungsmittel</note>
-          <price role="employee">5.45</price>
-          <price role="other">6.75</price>
-          <price role="student">4.15</price>
-        </meal>
-      </category>
-      <category name="Pastabar">
-        <meal>
-          <name>Pasta nach Wahl (GlW), Belugalinsenragout mit Tomaten</name>
-          <note>Sellerie und Sellerieerzeugnisse</note>
-          <note>Senf und Senferzeugnisse</note>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
-          <price role="employee">1.15</price>
-          <price role="other">1.40</price>
-          <price role="student">0.90</price>
-        </meal>
-        <meal>
-          <name>Pasta nach Wahl (GlW), Vegane Lauchcremesoße (So,Sl,GlW)</name>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
-          <price role="employee">1.15</price>
-          <price role="other">1.40</price>
-          <price role="student">0.90</price>
-        </meal>
-        <meal>
-          <name>Pasta nach Wahl (GlW), Curry-Gemüseragout</name>
-          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
-          <note>Sellerie und Sellerieerzeugnisse</note>
-          <note>Soja und Sojaerzeugnisse</note>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
-          <note>mensaVital</note>
-          <price role="employee">1.15</price>
-          <price role="other">1.40</price>
-          <price role="student">0.90</price>
-        </meal>
-      </category>
-      <category name="Gemüsebar">
-        <meal>
-          <name>Röstkartoffeln, Reis, buntes Gemüse, Pastinake- Sellerie- Karotte- Topinambur , Fingermöhrchen</name>
-          <note>Sellerie und Sellerieerzeugnisse</note>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
-          <price role="employee">1.15</price>
-          <price role="other">1.40</price>
-          <price role="student">0.90</price>
-        </meal>
-      </category>
-    </day>
     <day date="2026-12-01">
       <category name="Pottkieker">
         <meal>
@@ -117,6 +27,7 @@
       <category name="CampusVital">
         <meal>
           <name>Schupfnudeln mit (Ei,GlW), Haselnuss Pesto (2,Ei,Mi,Sw,NHa), Spitzkohl</name>
+          <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
           <note>Vegetarisch</note>
           <price role="employee">7.40</price>
           <price role="other">8.70</price>
@@ -137,7 +48,15 @@
       </category>
       <category name="Pastabar">
         <meal>
-          <name>Pennette (GlW), Tomatensoße mit Pastinaken und Thymian</name>
+          <name>Nudeltaschen mit Kartoffel-Quarkfüllung und Wirsing (1,Ei,Mi,GlW)</name>
+          <note>Vegetarisch</note>
+          <price role="employee">1.15</price>
+          <price role="other">1.40</price>
+          <price role="student">0.90</price>
+        </meal>
+        <meal>
+          <name>Pasta nach Wahl (GlW), Tomaten-Oliven-Ragout</name>
+          <note>Geschwärzt</note>
           <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
@@ -146,11 +65,16 @@
           <price role="student">0.90</price>
         </meal>
         <meal>
-          <name>Pennette (GlW), Rindfleischstreifen in cremiger Paprikasoße mit Auberginen und Chili</name>
-          <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
+          <name>Pasta nach Wahl (GlW), veganes Wurstgulasch Ungarische Art (So,Sl,GlW)</name>
+          <note>Vegan</note>
+          <note>enthält keine laktosehaltigen Lebensmittel</note>
+          <price role="employee">1.15</price>
+          <price role="other">1.40</price>
+          <price role="student">0.90</price>
+        </meal>
+        <meal>
+          <name>Pasta nach Wahl (GlW), Rindfleischstreifen und Pilze in Sahnesoße (3,So,Mi,Sl,GlW)</name>
           <note>Rind</note>
-          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
-          <note>Sellerie und Sellerieerzeugnisse</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
@@ -158,8 +82,7 @@
       </category>
       <category name="Gemüsebar">
         <meal>
-          <name>karamellisierte Schwarzwurzeln , gebratenem Wirsing, Mexikanisches Gemüse</name>
-          <note>Sellerie und Sellerieerzeugnisse</note>
+          <name>Broccoli, Prinzessbohnen, Erbsen-Karotten Gemüse</name>
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
           <note>mit Farbstoff</note>
@@ -200,6 +123,15 @@
       </category>
       <category name="CampusSpezial">
         <meal>
+          <name>Hausgemachte Gemüselasagne (Sojaprotein) (So,Mi,Sl,Sw,GlW), Tomaten- Basilikumsoße</name>
+          <note>Neu</note>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Vegetarisch</note>
+          <price role="employee">6.85</price>
+          <price role="other">8.15</price>
+          <price role="student">5.55</price>
+        </meal>
+        <meal>
           <name>Heute ist Schnitzeltag, Hähnchenbrust in Parmesanpanade (GlW), Pfeffersoße , Spicy Wedges</name>
           <note>Geflügel</note>
           <note>Lieblingsessen</note>
@@ -209,30 +141,21 @@
           <price role="other">7.50</price>
           <price role="student">4.90</price>
         </meal>
-        <meal>
-          <name>Hausgemachte Gemüselasagne (Sojaprotein) (So,Mi,Sl,Sw,GlW), Tomaten- Basilikumsoße</name>
-          <note>Neu</note>
-          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
-          <note>Vegetarisch</note>
-          <price role="employee">6.85</price>
-          <price role="other">8.15</price>
-          <price role="student">5.55</price>
-        </meal>
       </category>
       <category name="Pastabar">
-        <meal>
-          <name>Schupfnudeln (GlW), Wurzelgemüse in Sojacreme mit Rosmarin (So,Sl,GlW)</name>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
-          <price role="employee">1.15</price>
-          <price role="other">1.40</price>
-          <price role="student">0.90</price>
-        </meal>
         <meal>
           <name>Schupfnudeln (GlW), Tomatensoße mit dicken Bohnen und Hirtenkäse</name>
           <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
           <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
           <note>Vegetarisch</note>
+          <price role="employee">1.15</price>
+          <price role="other">1.40</price>
+          <price role="student">0.90</price>
+        </meal>
+        <meal>
+          <name>Schupfnudeln (GlW), Wurzelgemüse in Sojacreme mit Rosmarin (So,Sl,GlW)</name>
+          <note>Vegan</note>
+          <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
@@ -262,8 +185,12 @@
       </category>
       <category name="CampusSpezial">
         <meal>
-          <name>Entenkeule</name>
+          <name>Entenkeule , Geflügelrahmsoße , Apfelrotkohl , Kartoffelklöße, gebräunte Brösel (1,GlW)</name>
           <note>Geflügel</note>
+          <note>Geschwefelt</note>
+          <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>mit Antioxidationsmittel</note>
           <note>mit Konservierungsstoff</note>
           <note>mit Phosphat</note>
           <price role="employee">6.25</price>
@@ -271,10 +198,16 @@
           <price role="student">4.95</price>
         </meal>
         <meal>
-          <name>Veganer Weihnachtsbraten mit Soße (Sl,Sf,GlW)</name>
+          <name>Veganer Weihnachtsbraten mit Soße (Sl,Sf,GlW), Rote Zwiebel-Senf Marmelade , Apfelrotkohl , Röstkartoffeln</name>
           <note>Alkohol</note>
+          <note>Geschwefelt</note>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Senf und Senferzeugnisse</note>
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
+          <note>mit Antioxidationsmittel</note>
+          <note>mit Farbstoff</note>
+          <note>mit Konservierungsstoff</note>
           <price role="employee">6.25</price>
           <price role="other">7.55</price>
           <price role="student">4.95</price>
@@ -282,16 +215,18 @@
       </category>
       <category name="Pastabar">
         <meal>
-          <name>Vollkorn Penne (GlW)</name>
-          <note>Vegan</note>
+          <name>Vollkorn Penne (GlW), mit Hähnchenstreifen in einer pikanten Tomatensoße</name>
+          <note>Geflügel</note>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
         </meal>
         <meal>
-          <name>Vollkorn Penne (GlW)</name>
-          <note>Geflügel</note>
+          <name>Vollkorn Penne (GlW), Aglio e olio mit Tomate und Knoblauch in Olivenöl</name>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
@@ -300,9 +235,10 @@
       </category>
       <category name="Gemüsebar">
         <meal>
-          <name>Chili Weißkohl</name>
+          <name>Chili Weißkohl , gerösteter Rosenkohl mit Sesampaste , Paprikagemüse mit Zwiebeln und Lauch</name>
           <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
           <note>Sellerie und Sellerieerzeugnisse</note>
+          <note>Sesamsamen und Sesamsamenerzeugnisse</note>
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">1.15</price>
@@ -314,7 +250,7 @@
     <day date="2026-12-04">
       <category name="Pottkieker">
         <meal>
-          <name>Sojageschnetzeltes in Currysoße (Sojaprotein) (So,Sl,Sf,GlW)</name>
+          <name>Sojageschnetzeltes in Currysoße (Sojaprotein) (So,Sl,Sf,GlW), Reis</name>
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">3.50</price>
@@ -344,8 +280,16 @@
       </category>
       <category name="CampusWorld">
         <meal>
-          <name>Rote Beete Stäbchen (Mi,GlW)</name>
+          <name>Rote Beete Stäbchen (Mi,GlW), Remoulade , Gewürzgurke , Bratkartoffeln</name>
+          <note>Ei und Eierzeugnisse</note>
+          <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Senf und Senferzeugnisse</note>
           <note>Vegetarisch</note>
+          <note>mit Antioxidationsmittel</note>
+          <note>mit Farbstoff</note>
+          <note>mit Konservierungsstoff</note>
+          <note>mit Süßungsmittel</note>
           <price role="employee">6.30</price>
           <price role="other">7.60</price>
           <price role="student">5.00</price>
@@ -353,7 +297,8 @@
       </category>
       <category name="Pastabar">
         <meal>
-          <name>Eliche (GlW)</name>
+          <name>Eliche (GlW), Tomatensoße mit Auberginen, Paprika und Kapern</name>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">1.15</price>
@@ -361,7 +306,7 @@
           <price role="student">0.90</price>
         </meal>
         <meal>
-          <name>Käse- Ravioli (Ei,Mi,GlW)</name>
+          <name>Käse- Ravioli (Ei,Mi,GlW), Waldpilzen in Sahnesoße mit Basilikum und geräuchertem Knoblauch (Mi,Sw,GlW,GlG)</name>
           <note>Vegetarisch</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
@@ -370,8 +315,9 @@
       </category>
       <category name="Gemüsebar">
         <meal>
-          <name>Auberginen-Zucchini Gemüse</name>
+          <name>Auberginen-Zucchini Gemüse , Karotten Rustica, Blattspinat</name>
           <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Sellerie und Sellerieerzeugnisse</note>
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">1.15</price>
