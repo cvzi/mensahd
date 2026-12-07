@@ -18,7 +18,7 @@
       </category>
       <category name="CampusSpezial">
         <meal>
-          <name>Süßkartoffelpommes , Cajun Gemüse , Erbsen-Dip</name>
+          <name>Pommes Frites , Cajun Gemüse , Hummus</name>
           <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
           <note>Sellerie und Sellerieerzeugnisse</note>
           <note>Senf und Senferzeugnisse</note>
@@ -26,7 +26,6 @@
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
           <note>mit Antioxidationsmittel</note>
-          <note>mit Farbstoff</note>
           <note>mit Konservierungsstoff</note>
           <price role="employee">6.25</price>
           <price role="other">7.55</price>
@@ -42,10 +41,17 @@
           <price role="other">7.35</price>
           <price role="student">4.75</price>
         </meal>
+        <meal>
+          <name>Nudelsalat mit Milchschnitzel und Broccoli (3,5,Ei,Mi,Sw,GlW,GlH)</name>
+          <note>Vegetarisch</note>
+          <price role="employee">6.15</price>
+          <price role="other">7.45</price>
+          <price role="student">4.85</price>
+        </meal>
       </category>
       <category name="Pastabar">
         <meal>
-          <name>Pennette (GlW), mit cremiger Tomatensoße mit Harissa und Aubergine</name>
+          <name>Pasta (GlW), mit cremiger Tomatensoße mit Harissa und Aubergine</name>
           <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
           <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
           <note>Vegetarisch</note>
@@ -54,7 +60,7 @@
           <price role="student">0.90</price>
         </meal>
         <meal>
-          <name>Pennette (GlW), Sonnenblumenhack mit Rosenkohl in Sojacreme (Sonnenblumenprotein) (1,So,Sl,Sf,Sw,GlW)</name>
+          <name>Pasta (GlW), Sonnenblumenhack mit Rosenkohl in Sojacreme (Sonnenblumenprotein) (1,So,Sl,Sf,Sw,GlW)</name>
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">1.15</price>
@@ -64,7 +70,7 @@
       </category>
       <category name="Gemüsebar">
         <meal>
-          <name>Indische Kartoffeln , gebratenem Wirsing, Sesammöhrchen , Broccoli</name>
+          <name>Indische Kartoffeln , gebratenem Wirsing, Sesammöhrchen, Blumenkohl , Broccoli, Wirsing, Kartoffeln</name>
           <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
           <note>Senf und Senferzeugnisse</note>
           <note>Sesamsamen und Sesamsamenerzeugnisse</note>
@@ -110,16 +116,16 @@
       </category>
       <category name="Pastabar">
         <meal>
-          <name>Nudelauflauf mit Auberginen in Tomaten- Kräutersoße (1,Mi,Sw,GlW)</name>
-          <note>Vegetarisch</note>
+          <name>Mi Nudeln (GlW), Spinat-Erdnusssoße (2,En,So,Sl,Sw,GlW,NMa)</name>
+          <note>Vegan</note>
+          <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
         </meal>
         <meal>
-          <name>Mi Nudeln (GlW), Spinat-Erdnusssoße (2,En,So,Sl,Sw,GlW,NMa)</name>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
+          <name>Nudelauflauf mit Auberginen in Tomaten- Kräutersoße (1,Mi,Sw,GlW)</name>
+          <note>Vegetarisch</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
@@ -201,15 +207,6 @@
       </category>
       <category name="CampusWorld">
         <meal>
-          <name>Guacamole Bites (3,Mi,Sf,Sw,GlW), Mexican Reispfanne , Chili Dip</name>
-          <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
-          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
-          <note>Vegetarisch</note>
-          <price role="employee">6.90</price>
-          <price role="other">8.20</price>
-          <price role="student">5.60</price>
-        </meal>
-        <meal>
           <name>Hausgemachte Pasta (GlW), Grünkohl Pesto mit Kürbiskernen , Kürbis Confit</name>
           <note>Geschwefelt</note>
           <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
@@ -221,8 +218,24 @@
           <price role="other">6.50</price>
           <price role="student">3.90</price>
         </meal>
+        <meal>
+          <name>Guacamole Bites (3,Mi,Sf,Sw,GlW), Mexican Reispfanne , Chili Dip</name>
+          <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Vegetarisch</note>
+          <price role="employee">6.90</price>
+          <price role="other">8.20</price>
+          <price role="student">5.60</price>
+        </meal>
       </category>
       <category name="Pastabar">
+        <meal>
+          <name>Nudelauflauf mit Spinat in Sahnesoße und mit Hirtenkäse gebacken (Ei,Mi,Sw,GlW)</name>
+          <note>Vegetarisch</note>
+          <price role="employee">1.15</price>
+          <price role="other">1.40</price>
+          <price role="student">0.90</price>
+        </meal>
         <meal>
           <name>Eliche (GlW), Bohnencreme mit Rosmarin und getrockneten Tomaten</name>
           <note>Geschwefelt</note>
@@ -230,13 +243,6 @@
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
           <note>mit Konservierungsstoff</note>
-          <price role="employee">1.15</price>
-          <price role="other">1.40</price>
-          <price role="student">0.90</price>
-        </meal>
-        <meal>
-          <name>Nudelauflauf mit Spinat in Sahnesoße und mit Hirtenkäse gebacken (Ei,Mi,Sw,GlW)</name>
-          <note>Vegetarisch</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
@@ -257,18 +263,18 @@
       </category>
       <category name="Pastabar">
         <meal>
-          <name>Vollkorn Fusilli (GlW), rote Beete- Tomatensoße</name>
-          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
-          <note>Sellerie und Sellerieerzeugnisse</note>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
+          <name>Mini Kürbisgnocchi (Ei,GlW), Hausgemachte Käsesoße mit Wirsing und Chili (Mi,GlW,GlG)</name>
+          <note>Vegetarisch</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
         </meal>
         <meal>
-          <name>Mini Kürbisgnocchi (Ei,GlW), Hausgemachte Käsesoße mit Wirsing und Chili (Mi,GlW,GlG)</name>
-          <note>Vegetarisch</note>
+          <name>Vollkorn Fusilli (GlW), rote Beete- Tomatensoße</name>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Sellerie und Sellerieerzeugnisse</note>
+          <note>Vegan</note>
+          <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
