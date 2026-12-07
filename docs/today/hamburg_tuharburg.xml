@@ -6,10 +6,7 @@
     <day date="2026-12-07">
       <category name="Pottkieker">
         <meal>
-          <name>Orientalischer Gemüseeintopf</name>
-          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
-          <note>Sellerie und Sellerieerzeugnisse</note>
-          <note>Soja und Sojaerzeugnisse</note>
+          <name>Orientalischer Gemüseeintopf (So,Sl,Sw,GlW)</name>
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">3.50</price>
@@ -41,9 +38,8 @@
       </category>
       <category name="CampusSpezial">
         <meal>
-          <name>Hähnchen Crossies (GlW), Ananas-Chilisoße , Bratreis mit Gemüse (2,3,So,Sw,GlW)</name>
+          <name>Hähnchen Crossies (GlW), Ananas-Chili Dip , Bratreis mit Gemüse (2,3,So,Sw,GlW)</name>
           <note>Geflügel</note>
-          <note>Sellerie und Sellerieerzeugnisse</note>
           <note>Senf und Senferzeugnisse</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
           <note>mit Antioxidationsmittel</note>
@@ -55,17 +51,26 @@
       </category>
       <category name="Pastabar">
         <meal>
-          <name>Pennette (GlW), Sonnenblumenhack mit Rosenkohl in Sojacreme (Sonnenblumenprotein) (1,So,Sl,Sf,Sw,GlW)</name>
+          <name>Pasta nach Wahl (GlW), Auberginen-Tomaten-Ragout</name>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Sellerie und Sellerieerzeugnisse</note>
+          <note>Soja und Sojaerzeugnisse</note>
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
+          <note>mit Süßungsmittel</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
         </meal>
         <meal>
-          <name>Pennette (GlW), mit cremiger Tomatensoße mit Harissa und Aubergine</name>
-          <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
-          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <name>Maultaschen mit Spinatfüllung (GlW), Haselnuss Pesto (Mi,Sw,NHa)</name>
+          <note>Vegetarisch</note>
+          <price role="employee">1.15</price>
+          <price role="other">1.40</price>
+          <price role="student">0.90</price>
+        </meal>
+        <meal>
+          <name>Pasta nach Wahl (GlW), Soja-Geschnetzeltes Griechische Art mit Pilzen (So,Mi,Sl,Sf,GlW)</name>
           <note>Vegetarisch</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
@@ -74,10 +79,17 @@
       </category>
       <category name="Gemüsebar">
         <meal>
-          <name>gebratenem Wirsing, Sesammöhrchen , Broccoli</name>
-          <note>Sesamsamen und Sesamsamenerzeugnisse</note>
+          <name>Romanesco</name>
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
+          <price role="employee">1.15</price>
+          <price role="other">1.40</price>
+          <price role="student">0.90</price>
+        </meal>
+        <meal>
+          <name>Curryrahmwirsing (So,Mi,GlW)</name>
+          <note>Vegetarisch</note>
+          <note>mensaVital</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
@@ -135,6 +147,14 @@
       </category>
       <category name="Pastabar">
         <meal>
+          <name>Mi Nudeln (GlW), Spinat-Erdnusssoße (2,En,So,Sl,Sw,GlW,NMa)</name>
+          <note>Vegan</note>
+          <note>enthält keine laktosehaltigen Lebensmittel</note>
+          <price role="employee">1.15</price>
+          <price role="other">1.40</price>
+          <price role="student">0.90</price>
+        </meal>
+        <meal>
           <name>Spätzle (Ei,GlW), Schinken- Käsesoße mit Thymian</name>
           <note>Ei und Eierzeugnisse</note>
           <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
@@ -144,14 +164,6 @@
           <note>mit Antioxidationsmittel</note>
           <note>mit Konservierungsstoff</note>
           <note>mit Phosphat</note>
-          <price role="employee">1.15</price>
-          <price role="other">1.40</price>
-          <price role="student">0.90</price>
-        </meal>
-        <meal>
-          <name>Mi Nudeln (GlW), Spinat-Erdnusssoße (2,En,So,Sl,Sw,GlW,NMa)</name>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
@@ -239,16 +251,16 @@
       </category>
       <category name="Pastabar">
         <meal>
-          <name>Tortellini (Ei,Mi,GlW), Frischkäse- Gorgonzolasoße mit Kürbis (Mi,GlW,GlG)</name>
+          <name>Spaghetti (GlW), scharfe Tomatensoße mit Fenchel und Kichererbsen</name>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Vegan</note>
+          <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
         </meal>
         <meal>
-          <name>Spaghetti (GlW), scharfe Tomatensoße mit Fenchel und Kichererbsen</name>
-          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
+          <name>Tortellini (Ei,Mi,GlW), Frischkäse- Gorgonzolasoße mit Kürbis (Mi,GlW,GlG)</name>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
