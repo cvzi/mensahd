@@ -67,18 +67,18 @@
           <price role="student">0.90</price>
         </meal>
         <meal>
-          <name>mit cremiger Tomatensoße mit Harissa und Aubergine</name>
-          <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
-          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
-          <note>Vegetarisch</note>
+          <name>Sonnenblumenhack mit Rosenkohl in Sojacreme (Sonnenblumenprotein) (1,So,Sl,Sf,Sw,GlW)</name>
+          <note>Vegan</note>
+          <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
         </meal>
         <meal>
-          <name>Sonnenblumenhack mit Rosenkohl in Sojacreme (Sonnenblumenprotein) (1,So,Sl,Sf,Sw,GlW)</name>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
+          <name>mit cremiger Tomatensoße mit Harissa und Aubergine</name>
+          <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Vegetarisch</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
@@ -375,17 +375,6 @@
       </category>
       <category name="CampusVital">
         <meal>
-          <name>Hafer-Bratling auf Karottengemüse (GlW,GlH), Chimichurri , Pikante Kartoffeln</name>
-          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
-          <note>Sesamsamen und Sesamsamenerzeugnisse</note>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
-          <note>mit Antioxidationsmittel</note>
-          <price role="employee">6.60</price>
-          <price role="other">7.90</price>
-          <price role="student">5.30</price>
-        </meal>
-        <meal>
           <name>veganer Grillteller (Soja, Erbsen und Weizenprotein) mit veganem Kebab und vegane Hackbällchen (2,So,Sw,GlW,GlG), Ajvar Dip , Reis, Weißkrautsalat</name>
           <note>Geschwefelt</note>
           <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
@@ -398,8 +387,30 @@
           <price role="other">7.80</price>
           <price role="student">5.20</price>
         </meal>
+        <meal>
+          <name>Hafer-Bratling auf Karottengemüse (GlW,GlH), Chimichurri , Pikante Kartoffeln</name>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Sesamsamen und Sesamsamenerzeugnisse</note>
+          <note>Vegan</note>
+          <note>enthält keine laktosehaltigen Lebensmittel</note>
+          <note>mit Antioxidationsmittel</note>
+          <price role="employee">6.60</price>
+          <price role="other">7.90</price>
+          <price role="student">5.30</price>
+        </meal>
       </category>
       <category name="Pastabar">
+        <meal>
+          <name>Bohnencreme mit Rosmarin und getrockneten Tomaten</name>
+          <note>Geschwefelt</note>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Vegan</note>
+          <note>enthält keine laktosehaltigen Lebensmittel</note>
+          <note>mit Konservierungsstoff</note>
+          <price role="employee">1.15</price>
+          <price role="other">1.40</price>
+          <price role="student">0.90</price>
+        </meal>
         <meal>
           <name>Bolognese mit Rinderhackfleisch</name>
           <note>Rind</note>
@@ -415,17 +426,6 @@
           <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
-          <price role="employee">1.15</price>
-          <price role="other">1.40</price>
-          <price role="student">0.90</price>
-        </meal>
-        <meal>
-          <name>Bohnencreme mit Rosmarin und getrockneten Tomaten</name>
-          <note>Geschwefelt</note>
-          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
-          <note>Vegan</note>
-          <note>enthält keine laktosehaltigen Lebensmittel</note>
-          <note>mit Konservierungsstoff</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
@@ -545,6 +545,19 @@
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
           <price role="student">0.90</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-14">
+      <category name="CampusKlassiker">
+        <meal>
+          <name>Chili con Carne , Creme Fraiche , Reis</name>
+          <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
+          <note>Rind</note>
+          <note>mit Konservierungsstoff</note>
+          <price role="employee">6.25</price>
+          <price role="other">7.55</price>
+          <price role="student">4.95</price>
         </meal>
       </category>
     </day>
