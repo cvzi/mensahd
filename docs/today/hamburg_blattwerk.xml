@@ -4,10 +4,45 @@
 <openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
   <canteen>
     <day date="2026-12-11">
+      <category name="CampusKlassiker">
+        <meal>
+          <name>Mini Kürbisgnocchi (Ei,GlW), Hausgemachte Käsesoße mit Wirsing und Chili (Mi,GlW,GlG)</name>
+          <note>Vegetarisch</note>
+          <price role="employee">5.75</price>
+          <price role="other">7.05</price>
+          <price role="student">4.45</price>
+        </meal>
+      </category>
+      <category name="CampusVital">
+        <meal>
+          <name>Veganes Knusperschnitzel (GlW), Kartoffeltwister (GlW), Krautsalat , Knoblauchsoße</name>
+          <note>Geschwefelt</note>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Soja und Sojaerzeugnisse</note>
+          <note>Vegan</note>
+          <note>enthält keine laktosehaltigen Lebensmittel</note>
+          <note>mit Antioxidationsmittel</note>
+          <price role="employee">6.05</price>
+          <price role="other">7.35</price>
+          <price role="student">4.75</price>
+        </meal>
+      </category>
+      <category name="CampusSpezial">
+        <meal>
+          <name>Quorn-Bohnentopf mit Zwiebeln, Paprika , Reis</name>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Vegan</note>
+          <note>enthält keine laktosehaltigen Lebensmittel</note>
+          <price role="employee">5.45</price>
+          <price role="other">6.75</price>
+          <price role="student">4.15</price>
+        </meal>
+      </category>
       <category name="CampusWorld">
         <meal>
-          <name>Belgische Pommes, Planted Duck (Erbsen-, Sonnenblumen-, Hafer Proteine) (So,GlH), Kräuterdip , gepickelte rote Zwiebel und Frühlingslauch</name>
+          <name>Belgische Pommes mit gebratenem Sojastreifen , Kräuterdip , gepickelte rote Zwiebel und Frühlingslauch</name>
           <note>Senf und Senferzeugnisse</note>
+          <note>Soja und Sojaerzeugnisse</note>
           <note>Vegan</note>
           <note>enthält keine laktosehaltigen Lebensmittel</note>
           <price role="employee">6.40</price>
@@ -17,7 +52,7 @@
       </category>
       <category name="Pastabar">
         <meal>
-          <name>Vollkorn Fusilli (GlW), rote Beete- Tomatensoße</name>
+          <name>Pasta (GlW), rote Beete- Tomatensoße</name>
           <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
           <note>Sellerie und Sellerieerzeugnisse</note>
           <note>Vegan</note>
@@ -27,7 +62,10 @@
           <price role="student">0.90</price>
         </meal>
         <meal>
-          <name>Mini Kürbisgnocchi (Ei,GlW), Hausgemachte Käsesoße mit Wirsing und Chili (Mi,GlW,GlG)</name>
+          <name>Vollkorn Fusilli (GlW), Rahmsoße mit Bohnen, Knoblauch und Sahne</name>
+          <note>Milch und Milcherzeugnisse (einschließlich Laktose)</note>
+          <note>Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)</note>
+          <note>Sellerie und Sellerieerzeugnisse</note>
           <note>Vegetarisch</note>
           <price role="employee">1.15</price>
           <price role="other">1.40</price>
