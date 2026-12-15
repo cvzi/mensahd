@@ -3,21 +3,10 @@
 <?xml-stylesheet href="https://cdn.jsdelivr.net/npm/om-style@1.0.0/lightgreen.css" type="text/css"?>
 <openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
   <canteen>
-    <day date="2026-12-15">
+    <day date="2026-12-16">
       <category name="Vorspeise">
         <meal>
-          <name>Selleriecremesuppe</name>
-          <note>Milch und Laktose</note>
-          <note>Nährwerte pro 100 g 
-Brennwert: 248.8 kj / 59.0 kcal 
-Fett: 4.1 g 
- - davon ges. FS: 2.4 g 
-Kohlenhydrate: 3.9 g 
- - davon Zucker: 0.5 g 
-Eiweiß: 1.1 g 
-Salz: 0.3 g</note>
-          <note>Schwefeldioxid SO2 und Sulfite</note>
-          <note>Sellerie</note>
+          <name>Tagessuppe</name>
           <price role="employee">1.39</price>
           <price role="other">1.79</price>
           <price role="student">0.99</price>
@@ -25,17 +14,17 @@ Salz: 0.3 g</note>
       </category>
       <category name="Veganer renner">
         <meal>
-          <name>Chili sin Carne und Reis</name>
+          <name>Penne an Tomatensugo mit Kräutern</name>
           <note>Nährwerte pro 100 g 
-Brennwert: 549.2 kj / 131.0 kcal 
-Fett: 1.8 g 
- - davon ges. FS: 0.6 g 
-Kohlenhydrate: 20.8 g 
- - davon Zucker: 2.9 g 
-Eiweiß: 7.6 g 
-Salz: 0.5 g</note>
+Brennwert: 659.7 kj / 158.0 kcal 
+Fett: 3.1 g 
+ - davon ges. FS: 1.0 g 
+Kohlenhydrate: 26.7 g 
+ - davon Zucker: 2.3 g 
+Eiweiß: 4.6 g 
+Salz: 0.3 g</note>
           <note>Sellerie</note>
-          <note>Soja</note>
+          <note>Weizen</note>
           <note>vegan</note>
           <price role="employee">5.99</price>
           <price role="other">6.49</price>
@@ -44,39 +33,41 @@ Salz: 0.5 g</note>
       </category>
       <category name="Hauptgericht">
         <meal>
-          <name>Schweinebraten mit Bratensauce , Rotkraut und Kartoffelknödel</name>
+          <name>Mini-Frühlingsrollen mit fruchtiger Currysauce und Duftreis</name>
+          <note>Milch und Laktose</note>
           <note>Nährwerte pro 100 g 
-Brennwert: 521.9 kj / 125.0 kcal 
-Fett: 6.8 g 
- - davon ges. FS: 2.4 g 
-Kohlenhydrate: 10.9 g 
- - davon Zucker: 2.5 g 
-Eiweiß: 7.2 g 
-Salz: 2.3 g</note>
-          <note>Schwein</note>
+Brennwert: 626.1 kj / 150.0 kcal 
+Fett: 6.5 g 
+ - davon ges. FS: 2.1 g 
+Kohlenhydrate: 24.7 g 
+ - davon Zucker: 2.3 g 
+Eiweiß: 2.7 g 
+Salz: 0.5 g</note>
           <note>Sellerie</note>
-          <note>mit Süßungsmitteln</note>
+          <note>Soja</note>
+          <note>Weizen</note>
+          <note>vegetarisch</note>
+          <price role="employee">8.00</price>
+          <price role="other">8.50</price>
+          <price role="student">5.00</price>
+        </meal>
+        <meal>
+          <name>Schweinegulasch mit Paprika und Spätzle</name>
+          <note>Dinkel</note>
+          <note>Ei</note>
+          <note>Nährwerte pro 100 g 
+Brennwert: 533.8 kj / 127.0 kcal 
+Fett: 6.0 g 
+ - davon ges. FS: 1.1 g 
+Kohlenhydrate: 10.8 g 
+ - davon Zucker: 0.9 g 
+Eiweiß: 10.4 g 
+Salz: 0.5 g</note>
+          <note>Schwein</note>
+          <note>Weizen</note>
           <price role="employee">8.40</price>
           <price role="other">8.90</price>
           <price role="student">5.40</price>
-        </meal>
-        <meal>
-          <name>Ofenkartoffel mit veganem Sour Creme Dip und Salat</name>
-          <note>Hafer</note>
-          <note>Nährwerte pro 100 g 
-Brennwert: 367.8 kj / 88.0 kcal 
-Fett: 3.7 g 
- - davon ges. FS: 0.3 g 
-Kohlenhydrate: 11.3 g 
- - davon Zucker: 0.8 g 
-Eiweiß: 1.9 g 
-Salz: 0.6 g</note>
-          <note>Schwefeldioxid SO2 und Sulfite</note>
-          <note>Soja</note>
-          <note>vegan</note>
-          <price role="employee">6.80</price>
-          <price role="other">7.30</price>
-          <price role="student">3.80</price>
         </meal>
       </category>
       <category name="Buffet">
@@ -110,51 +101,44 @@ Salz: 1.1 g</note>
       </category>
       <category name="Beilage">
         <meal>
-          <name>, Rotkraut</name>
-          <note>Nährwerte pro 100 g 
-Brennwert: 231.2 kj / 55.0 kcal 
-Fett: 0.9 g 
- - davon ges. FS: 0.2 g 
-Kohlenhydrate: 10.0 g 
- - davon Zucker: 7.4 g 
-Eiweiß: 1.1 g 
-Salz: 1.6 g</note>
-          <note>Sellerie</note>
-          <note>mit Süßungsmitteln</note>
-          <note>vegan</note>
+          <name>Tagesgemüse</name>
           <price role="employee">1.39</price>
           <price role="other">1.79</price>
           <price role="student">0.99</price>
         </meal>
         <meal>
-          <name>Kartoffelknödel</name>
+          <name>Penne</name>
           <note>Nährwerte pro 100 g 
-Brennwert: 437.8 kj / 105.0 kcal 
-Fett: 0.1 g 
- - davon ges. FS: 0.0 g 
-Kohlenhydrate: 23.9 g 
- - davon Zucker: 0.3 g 
-Eiweiß: 1.2 g 
-Salz: 4.1 g</note>
-          <note>vegan</note>
-          <price role="employee">1.69</price>
-          <price role="other">2.09</price>
-          <price role="student">1.29</price>
-        </meal>
-        <meal>
-          <name>Reis</name>
-          <note>Nährwerte pro 100 g 
-Brennwert: 570.4 kj / 136.0 kcal 
-Fett: 3.0 g 
- - davon ges. FS: 1.5 g 
-Kohlenhydrate: 24.5 g 
- - davon Zucker: 0.1 g 
-Eiweiß: 2.3 g 
-Salz: 0.4 g</note>
+Brennwert: 720.4 kj / 172.0 kcal 
+Fett: 4.3 g 
+ - davon ges. FS: 2.1 g 
+Kohlenhydrate: 27.8 g 
+ - davon Zucker: 1.1 g 
+Eiweiß: 4.6 g 
+Salz: 0.1 g</note>
+          <note>Weizen</note>
           <note>vegan</note>
           <price role="employee">1.49</price>
           <price role="other">1.89</price>
           <price role="student">1.09</price>
+        </meal>
+        <meal>
+          <name>Spätzle</name>
+          <note>Dinkel</note>
+          <note>Ei</note>
+          <note>Nährwerte pro 100 g 
+Brennwert: 817.0 kj / 195.0 kcal 
+Fett: 7.2 g 
+ - davon ges. FS: 2.7 g 
+Kohlenhydrate: 25.8 g 
+ - davon Zucker: 0.2 g 
+Eiweiß: 6.6 g 
+Salz: 0.9 g</note>
+          <note>Weizen</note>
+          <note>vegetarisch</note>
+          <price role="employee">1.69</price>
+          <price role="other">2.09</price>
+          <price role="student">1.29</price>
         </meal>
         <meal>
           <name>Beilagensalat</name>
@@ -174,16 +158,17 @@ Salz: 0.1 g</note>
       </category>
       <category name="Dessert">
         <meal>
-          <name>Weißes Mousse au chocolat</name>
+          <name>Buttermilchdessert Mango</name>
           <note>Milch und Laktose</note>
           <note>Nährwerte pro 100 g 
-Brennwert: 566.1 kj / 135.0 kcal 
-Fett: 6.1 g 
- - davon ges. FS: 4.4 g 
-Kohlenhydrate: 15.9 g 
- - davon Zucker: 13.6 g 
-Eiweiß: 4.0 g 
-Salz: 0.2 g</note>
+Brennwert: 426.0 kj / 102.0 kcal 
+Fett: 3.5 g 
+ - davon ges. FS: 2.3 g 
+Kohlenhydrate: 15.0 g 
+ - davon Zucker: 13.0 g 
+Eiweiß: 2.5 g 
+Salz: 0.1 g</note>
+          <note>vegetarisch</note>
           <price role="employee">1.69</price>
           <price role="other">2.09</price>
           <price role="student">1.29</price>
