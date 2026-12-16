@@ -251,7 +251,7 @@ def _generateCanteenMeta(source, name, url_template):
         xml = template.format(**data)
         return xml
 
-    return getEmptyFeed("Unkown canteen - wrong name?")
+    return getEmptyFeed("Unknown canteen - wrong name?")
 
 
 def _generateCanteenList_JSON(source, url_template):
@@ -264,6 +264,10 @@ def _generateCanteenList_JSON(source, url_template):
             continue
 
         shortName = _getShortNameMeta(mensa["xml"])
+
+        if not shortName:
+            logging.warning(f"Skipping unknown canteen in json: '{mensa['xml']}'")
+            continue
 
         data[shortName] = url_template.format(
             metaOrFeed='meta', mensaReference=urllib.parse.quote(shortName))
